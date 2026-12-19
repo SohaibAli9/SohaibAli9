@@ -17,7 +17,7 @@ AI Systems Engineer & Independent Researcher. Founder at Olympus Labs. Building 
 
 **Engineering**
 
-- **[Fund Tax Check](https://fundtaxcheck.com)**: State-tax lookup for US mutual funds and ETFs, with a CC0 dataset and a public MCP server. ([data](https://github.com/SohaibAli9/fund-tax-check-data), [mcp](https://github.com/SohaibAli9/fund-tax-check-mcp))
+- **[Fund Tax Check](https://fundtaxcheck.com)**: State-tax lookup for 3,227 US funds across 16 issuers, with a CC0 dataset and live MCP server. ([data](https://github.com/SohaibAli9/fund-tax-check-data), [mcp](https://github.com/SohaibAli9/fund-tax-check-mcp))
 - **[SBA Deal Check](https://sbadealcheck.com)**: SBA 7(a) pre-LOI deal stress-tester and FOIA lender lookup, listed in the Official MCP Registry. ([data](https://github.com/SohaibAli9/sba-acquisition-data), [mcp](https://github.com/SohaibAli9/sba-deal-check-mcp))
 - **[doc-ai-eval-harness](https://github.com/SohaibAli9/doc-ai-eval-harness)**: Eval, regression gate, and cost-aware routing for document AI: best-model quality at 72% lower cost.
 - **[grounded-report-engine](https://grounded-reports.olympuslabs.ink)**: Document workbench that ties every filled number to a verified page, cell, or section. ([code](https://github.com/SohaibAli9/grounded-report-engine))
@@ -27,7 +27,7 @@ AI Systems Engineer & Independent Researcher. Founder at Olympus Labs. Building 
 **Research**
 
 - **[Depth-one QAOA on Pure q-Spin Glasses](https://github.com/SohaibAli9/a59-qaoa-finite-size)**: Certified finite-size bounds for depth-one QAOA on pure q-spin glasses (Open Quantum Problems A59).
-- **[Formal Proofs & Disproofs in Lean 4](https://github.com/SohaibAli9/math-research)**: Lean 4 kernel-checked disproofs of Kourovka 20.52 and Lillo-Rosas 6.9, plus a proof of Kourovka 20.51.
+- **[Formal Proofs & Disproofs in Lean 4](https://github.com/SohaibAli9/math-research)**: Five Palomar Registry Lean 4 entries, including Kourovka 20.52 and 20.51, Lillo-Rosas 6.9, and 4-qubit semi-Clifford gates.
 - **[LiftCert: Cyclic-Lift CSS qLDPC Codes](https://github.com/SohaibAli9/liftcert)**: Recover, relift, and certify cyclic-lift CSS qLDPC codes in pure NumPy and SciPy.
 
 More work, notes, and live demos at **[sohaibali.me](https://sohaibali.me)**.
